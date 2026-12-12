@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Armani's Computer Science ePortfolio">
-    <title>Armani | Computer Science ePortfolio</title>
+    <title>Armani Pompey | Computer Science ePortfolio</title>
 
     <style>
         :root {
@@ -143,142 +143,154 @@
                 padding: 20px;
             }
         }
-    </style>
+    
+        header { padding: 36px 20px; }
+        main { max-width: 920px; }
+        h2 { line-height: 1.25; }
+        nav a:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid #1b81ab; outline-offset: 4px; }
+        .reading { max-width: 74ch; }
+        .resources { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 12px 0; }
+        .resources .button { margin: 0; padding: 6px 11px; }
+        details { margin: 16px 0; border: 1px solid #d5e1ed; padding: 10px 14px; border-radius: 6px; }
+        summary { cursor: pointer; color: #1d527c; font-weight: bold; }
+        video { display: block; background: #111c2b; width: 100%; max-width: 960px; border-radius: 8px; }
+        pre { font-size: 0.88rem; padding: 12px 14px; background: #14263d; color: white; overflow: auto; }
+        li { margin-bottom: 7px; }
+        a { color: #1d527c; }
+        </style>
 </head>
 
 <body>
-
 <header>
-    <h1>Armani</h1>
-    <p>Computer Science ePortfolio | Southern New Hampshire University</p>
-    <p>Aspiring Computer Systems Analyst</p>
+  <h1>Armani Pompey</h1>
+  <p>Computer Science ePortfolio | Southern New Hampshire University</p>
 </header>
-
-<nav>
-    <a href="#about">About Me</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#capstone">CS 499 Capstone</a>
+<nav aria-label="Portfolio">
+  <a href="#about">Self-Assessment</a>
+  <a href="#code-review">Code Review</a>
+  <a href="#projects">Projects</a>
+  <a href="#outcomes">Course Outcomes</a>
 </nav>
-
-<main>
-
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I'm a Computer Science student at Southern New Hampshire University
-            with an interest in systems analysis, technology, and problem-solving.
-            Throughout my program, I've gained experience with software development,
-            databases, and understanding how different parts of a system work together.
-        </p>
-
-        <p>
-            My career goal is to become a Computer Systems Analyst. I'm interested
-            in understanding how organizations use technology, identifying areas
-            that could be improved, and helping develop solutions that make
-            systems more efficient and reliable.
-        </p>
-    </section>
-
-    <section id="projects">
-        <h2>Featured Projects</h2>
-
-        <p>
-            These projects represent different areas of computer science
-            that I've studied throughout my degree program.
-            I'll continue updating this section as I complete my
-            CS 499 capstone enhancements.
-        </p>
-
-        <div class="project">
-            <h3>Travlr Getaways</h3>
-            <p><strong>Software Engineering and Design</strong></p>
-            <p>I moved the trip operations into a service layer, tightened date and price validation, and fixed a bug that kept admins from changing a trip code. I tested the trip API and checked the main workflows with Angular and MongoDB.</p>
-            <p>
-                <a class="button" href="CS499_Milestone_Two_Travlr_Source.zip">Download source ZIP</a>
-                <a class="button" href="CS499_Milestone_Two_Enhancement_Narrative.docx">Download narrative (Word)</a>
-            </p>
-
-            <span class="tag">Software Design</span>
-            <span class="tag">System Architecture</span>
-            <span class="tag">Testing</span>
-        </div>
-
-        <div class="project">
-            <h3>The Gaming Room</h3>
-            <p><strong>Algorithms and Data Structures</strong></p>
-            <p>I added HashMap indexes for game IDs and names while keeping the original display order. I compared the new lookups with a working linear-search version and checked that both returned the same results.</p>
-            <p>
-                <a class="button" href="CS499_Milestone_Three_Gaming_Room_Source.zip">Download source ZIP</a>
-                <a class="button" href="CS499_Milestone_Three_Enhancement_Narrative.docx">Download narrative (Word)</a>
-            </p>
-
-            <span class="tag">Algorithms</span>
-            <span class="tag">Data Structures</span>
-            <span class="tag">Efficiency</span>
-        </div>
-
-        <div class="project">
-            <h3>Grazioso Salvare</h3>
-            <p><strong>Databases</strong></p>
-            <p>I improved a shelter dashboard that helps users find dogs for rescue training. I moved paging and breed counts into MongoDB, validated searches, and added an index for rescue filters. In a test with 6,000 sample records, MongoDB examined 60 documents instead of 901 to return the same first ten Water Rescue matches.</p>
-            <p>
-                <a class="button" href="CS499_Milestone_Four_Grazioso_Salvare_Source.zip">Download source ZIP</a>
-                <a class="button" href="CS499_Milestone_Four_Enhancement_Narrative.docx">Download narrative (Word)</a>
-            </p>
-
-            <span class="tag">MongoDB</span>
-            <span class="tag">Database Design</span>
-            <span class="tag">Query Indexing</span>
-        </div>
-    </section>
-
-    <section id="skills">
-        <h2>Technical Skills</h2>
-
-        <span class="tag">Systems Analysis</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">Node.js</span>
-        <span class="tag">Express</span>
-        <span class="tag">MongoDB</span>
-        <span class="tag">Software Design</span>
-        <span class="tag">Problem-Solving</span>
-        <span class="tag">Cybersecurity Fundamentals</span>
-        <span class="tag">Technical Documentation</span>
-    </section>
-
-    <section id="capstone">
-        <h2>CS 499 Computer Science Capstone</h2>
-
-        <p>
-            This ePortfolio is being developed as part of my CS 499
-            Computer Science Capstone at Southern New Hampshire University.
-            The goal is to demonstrate how I've grown throughout the
-            program by improving projects I've previously completed.
-        </p>
-
-        <p>
-            My enhancements will focus on software engineering and design,
-            algorithms and data structures, and databases. I'll document
-            the changes I make, explain my design decisions, and evaluate
-            how those improvements affect the overall system.
-        </p>
-
-        <a class="button"
-           href="https://github.com/savante-p"
-           target="_blank"
-           rel="noopener noreferrer">
-            View My GitHub
-        </a>
-    </section>
-
+<main id="main">
+  <section id="about">
+    <h2>Professional Self-Assessment</h2>
+    <div class="reading"><h3>What brought me to systems analysis</h3>
+<p>I&#x27;m Armani Pompey, a Computer Science student at Southern New Hampshire University and a pharmacy technician in the outpatient pharmacy at Emory University Hospital. Working in pharmacy has made me pay attention to what happens between the steps in a process. Someone may know exactly what they need and still have to wait because the person handling the next step is missing a piece of information. I want to become a systems analyst and work with teams that plan, test, and roll out new systems. I can read the code when I need to, and I&#x27;m just as interested in finding out what a change does to the people using it.</p>
+<p>Pharmacy is where I&#x27;ve practiced working across roles. A pharmacist and a technician can look at the same issue and need different details to decide what to do next. When I hand something off, I try to explain what I&#x27;ve already checked and where I need someone else&#x27;s judgment. My coursework gave me a way to bring that habit into technical work. In a capstone journal, I looked at passkeys and asked what happens when a user replaces a phone. I also looked at FHIR and considered how two systems could exchange a medication list and still interpret it differently. Those are questions I&#x27;d bring to a project meeting with both the people building a system and the people relying on it.</p>
+<p>The program also gave me practice making decisions I could explain and test. In software engineering, I learned to trace what happens from the interface to the server and database before I change a rule. In data structures, I saw how a faster lookup can take more memory and make inserts more complicated. Database work taught me to look at what the engine actually reads and how it picks an index. I also started asking security questions earlier. I want to know who can change a record, what happens when a request is incomplete, and what information the system gives away when something fails.</p>
+<h3>What the three projects show</h3>
+<p>Travlr Getaways shows how I worked through a change that touched an admin form, an API, and stored data. I moved trip rules into a service and fixed an edit that used the new trip code to look up the old record. Prof. Sanford suggested more automated coverage. I added checks for single-field edits, invalid updates, and database failures during writes. All 13 API tests passed using mocked database operations.</p>
+<p>The Gaming Room gave me a way to put numbers on a design decision. I finished the linear lookup first so I&#x27;d have a fair baseline. On a 5,000-game sample, the median time for 10,000 ID lookups went from about 31.6 milliseconds to 0.27 milliseconds with a HashMap. I kept the list for display order and checked that the list and maps still returned the same game objects.</p>
+<p>Grazioso Salvare shows how I measured the work behind one screen. I moved paging and breed counts into MongoDB and limited which searches and writes the application would accept. With 6,000 generated records, MongoDB examined 60 documents with the new rescue index, down from 901, and returned the same first ten Water Rescue matches in the same order. The database suite passed all 10 checks, including a failed write and a search that returns no matches.</p>
+<p>Together these projects show how I work through an existing system. I trace what the user is trying to do, identify where the problem starts, and collect evidence that someone else can use to review the change. That&#x27;s the approach I want to bring to systems analysis, especially when a rollout has to work for both technical teams and the people using the system every day.</p>
+</div>
+    <div class="resources"><a class="button" href="CS499_Professional_Self_Assessment.docx">Download self-assessment (Word)</a></div>
+  </section>
+  <section id="code-review">
+    <h2>Code Review</h2>
+    <p>This captioned walkthrough revisits the three original artifacts. It covers how each worked, what needed attention, and the changes I planned for the capstone.</p>
+    <video controls playsinline preload="metadata" aria-label="Captioned walkthrough of the original CS 499 code">
+      <source src="cs499-code-review.mp4" type="video/mp4">
+    </video>
+    <p><a href="cs499-code-review.mp4" download>Download the code review video (MP4)</a></p>
+    <details><summary>Read the walkthrough and view the original code excerpts</summary>
+    <h3>00:00 · Reviewing the original versions</h3><p>These are the original versions of my three projects. For each one, I’ll show how it worked, where I saw room for improvement, and what I chose to change.</p>
+<h3>00:25 · Original trip controller</h3><p><code>trips.js</code></p><pre><code> 39  const newTrip = new Trip({
+ 40      code: req.body.code,
+ 41      name: req.body.name,
+ 42      length: req.body.length,
+ 43      start: req.body.start,
+ 44      resort: req.body.resort,
+ 45      perPerson: req.body.perPerson,
+ 46      image: req.body.image,
+ 47      description: req.body.description
+ 48  });
+ 50  const q = await newTrip.save();</code></pre><p>The public site shows trips and the admin can edit them. The original controller reads request fields, creates the MongoDB record, and handles the HTTP response. That puts the rules and the response in the same place.</p>
+<h3>00:55 · Original edit workflow</h3><p><code>edit-trip.component.ts</code></p><pre><code> 84  public onSubmit(): void {
+ 85    this.submitted = true;
+ 87    if (this.editForm.valid) {
+ 88      this.tripDataService.updateTrip(this.editForm.value)
+ 89        .subscribe({</code></pre><p>The form passes the edited trip to the data service. The service uses its current code in the request URL, so renaming the code can make the API look for the wrong trip. I planned to preserve the original code for lookup, move trip rules into a service, and test invalid edits and database failures.</p>
+<h3>01:28 · Original game list</h3><p><code>GameService.java</code></p><pre><code> 32  public Game addGame(String name) {
+ 34      // a local game instance
+ 35      Game game = null;
+ 37      // FIXME: Use iterator to look for existing game with same name
+ 38      // if found, simply return the existing instance
+ 40      // if not found, make a new game instance and add to list of games
+ 41      if (game == null) {
+ 42          game = new Game(nextGameId++, name);
+ 43          games.add(game);</code></pre><p>GameService keeps active games in a list and assigns IDs. The original add method had a placeholder for the duplicate check. Because the search was unfinished, it could add a second object for the same name.</p>
+<h3>01:57 · Original lookup by ID</h3><p><code>GameService.java</code></p><pre><code> 68  public Game getGame(long id) {
+ 70      // a local game instance
+ 71      Game game = null;
+ 73      // FIXME: Use iterator to look for existing game with same id
+ 74      // if found, simply assign that instance to the local variable
+ 76      return game;</code></pre><p>The original ID and name searches were unfinished. My plan was to finish a linear-search baseline first, then add separate maps for ID and normalized name. Keeping the list preserves display order. The maps use more memory and must stay in sync with the list.</p>
+<h3>02:27 · Original database reads</h3><p><code>CRUD_Python_Module.py</code></p><pre><code> 42  def read(self, query):
+ 43      if query is not None:
+ 44          data = self.database.animals.find(query, {&quot;_id&quot;: False})
+ 45          return list(data)
+ 46      else:
+ 47          return []</code></pre><p>The Python dashboard reads MongoDB animal records for rescue searches. This method builds a list from every matching document before the dashboard pages the results. I planned to page in MongoDB and test a compound index against the Water Rescue search.</p>
+<h3>02:57 · Original database writes</h3><p><code>CRUD_Python_Module.py</code></p><pre><code> 50  def update(self, query, new_values):
+ 51      if query is not None and new_values is not None:
+ 52          result = self.database.animals.update_many(query, {&quot;$set&quot;: new_values})
+ 53          return result.modified_count
+ 54      else:
+ 55          return 0
+ 57  # Delete method to implement the D in CRUD.
+ 58  def delete(self, query):
+ 59      if query is not None:
+ 60          result = self.database.animals.delete_many(query)</code></pre><p>Both write methods accept broad filters. I planned for edits and deletes to require a single unambiguous animal ID, validate what could be written, and move connection settings out of the source. I also wanted error messages that could help users without exposing private details.</p>
+<h3>03:29 · What the review and changes demonstrate</h3><p>The review gives teammates something concrete to discuss. Explaining the code and choices supports communication. The list and MongoDB comparisons show trade-offs. The service and automated tests show practical implementation. Input checks and safer database access show how I approached security.</p>
+</details>
+  </section>
+  <section id="projects">
+    <h2>Capstone Projects</h2>
+    <article class="project" id="travlr">
+      <h3>Travlr Getaways</h3>
+      <p><strong>CS 465 · Software Design and Engineering</strong></p>
+      <div class="resources"><a class="button" href="CS499_Milestone_Two_Travlr_Source.zip">Download original and enhanced code ZIP</a><a class="button" href="CS499_Milestone_Two_Enhancement_Narrative.docx">Download narrative (Word)</a></div>
+      <p>In the ZIP, see Original/cs465-fullstack-module7 and Enhanced/cs465-fullstack-module7.</p>
+      <details><summary>Read the Travlr Getaways narrative</summary><div class="reading"><p>I built Travlr Getaways for CS 465. It has a public site where customers can browse trips and an Angular admin page for managing them. Both use an Express API that gets its data from MongoDB. I picked Travlr for my ePortfolio because I want to go into systems analysis, and this gave me a chance to follow the same trip from the form all the way to the database. In my original code, the controller handled the database calls and decided what the API should send back.</p>
+<p>I moved the trip operations into a service and kept the HTTP responses in the controller. That gave me one place to check dates, prices, and which fields can be saved. Now, if someone enters February 29 in a year that isn’t a leap year, the API rejects it before trying to save the trip. If a database call fails unexpectedly, the API sends a general error message so the user doesn’t see internal details. I also fixed the edit form so it looks up the trip by its original code when the person editing it enters a new one.</p>
+<p>The part I had to think through was what the rest of the app already expected. The admin page reads the first item in the lookup response, so changing that response from an array to an object would’ve broken the page. I also kept partial edits because an update may only include one field. Adding a service means there’s another file to open when I trace a request, but it’s easier to find and change a trip rule when it’s in one place. I also checked the app with a local MongoDB instance by signing in through the admin page, adding a trip, and changing its code. I could see the trip on the public site and remove it through the API.</p>
+<p>Prof. Sanford suggested expanding the tests for partial updates, invalid requests, and database failures. I added a price-only update test, checked that invalid edits stop before a write, and simulated failures during create, update, and delete. The API returned the same general error message for each failed write. All 13 automated tests passed with the database calls mocked.</p>
+<p>I documented the request flow for Outcome 2. Deciding what to move into the service and what the API needed to keep supports Outcome 3. The refactor and tests are my strongest evidence for Outcome 4. For Outcome 5, I made the API stricter about what it accepts and more careful about what it sends back when something goes wrong.</p>
+</div></details>
+    </article><article class="project" id="gaming-room">
+      <h3>The Gaming Room</h3>
+      <p><strong>CS 230 · Algorithms and Data Structures</strong></p>
+      <div class="resources"><a class="button" href="CS499_Milestone_Three_Gaming_Room_Source.zip">Download original and enhanced code ZIP</a><a class="button" href="CS499_Milestone_Three_Enhancement_Narrative.docx">Download narrative (Word)</a></div>
+      <p>In the ZIP, see Original/module2, Baseline/module2, and Enhanced/module2.</p>
+      <details><summary>Read the The Gaming Room narrative</summary><div class="reading"><p>I picked The Gaming Room for my ePortfolio because the lookup code gave me something I could improve and measure. It’s a Java project I worked on during the Module Two milestone in CS 230. The game service keeps track of active games, and the project also has classes for teams and players. The version I had still had some unfinished methods, so I got the original list searches working first. That gave me something fair to compare the new version against.</p>
+<p>I kept the list so games would still display in the order they were added. Then I added two HashMaps, one for game IDs and one for names. The name map uses a lowercase version of the name with the extra spaces at the beginning and end removed. That way, entering “First Game” again with different capitalization still returns the same game. I liked that I could make the search faster without changing how the rest of the program displays the games.</p>
+<p>The part I had to think through was keeping the three collections in sync. If a game went into the list but didn’t make it into one of the maps, it could show up on screen and still be missing from a search. I checked that both lookups returned the same objects as the list. At 5,000 games, the median time for 10,000 ID lookups went from about 31.6 ms with the list search to 0.27 ms with the map in my test. The numbers will vary, but the comparison helped me understand what I get for using more memory. A list search can grow with the number of games, while a map lookup takes about the same amount of work on average.</p>
+<p>This enhancement gave me evidence for explaining a technical decision (Outcome 2), comparing lookup designs and their costs (Outcome 3), and testing the Java implementation (Outcome 4). I cover input boundaries and data protection more directly in Travlr Getaways and Grazioso Salvare.</p>
+</div></details>
+    </article><article class="project" id="grazioso">
+      <h3>Grazioso Salvare</h3>
+      <p><strong>CS 340 · Databases</strong></p>
+      <div class="resources"><a class="button" href="CS499_Milestone_Four_Grazioso_Salvare_Source.zip">Download original and enhanced code ZIP</a><a class="button" href="CS499_Milestone_Four_Enhancement_Narrative.docx">Download narrative (Word)</a></div>
+      <p>In the ZIP, see Original/code_files and Enhanced/code_files.</p>
+      <details><summary>Read the Grazioso Salvare narrative</summary><div class="reading"><p>In CS 340, I built a dashboard for Grazioso Salvare to look through animal shelter records for dogs that might qualify for rescue training. I chose it for my portfolio because I could go back to one button, Water Rescue, and follow what happened after someone clicked it. In my original project, the screen showed ten animals at a time, but Python had already loaded every match from MongoDB. Looking at the first page, I wouldn’t have known the difference.</p>
+<p>For this version, I had MongoDB sort the matches and return ten records at a time. That raised a question about the breed chart. If a coordinator goes to page two of the same search, should the chart change? I wanted it to describe the whole group of candidates. I had MongoDB count each breed across the full search so someone can look through the table without losing that bigger picture.</p>
+<p>The surprise came when I compared the Water Rescue query before and after adding an index. MongoDB was already using its built-in ID index to put the results in order. On 6,000 generated records, it still examined 901 documents to find the first ten dogs. With an index on animal type, sex, breed, and age, it examined 60 and returned the same ten dogs in the same order. That comparison is why I’d keep the index for this search, even with the extra work of maintaining it when records change.</p>
+<p>I met the goals I set for this project in Module One. Explaining what those counts mean gave me practice with technical writing (Outcome 2). Comparing the two query plans addressed Outcome 3, and building and testing the database queries addressed Outcome 4. For Outcome 5, I moved the connection settings out of the code and limited the fields a request can use. I also tested what happens when two shelter records share an animal ID. The module stops the edit or deletion because it can’t tell which record the person meant.</p>
+<p>For the final version, I checked an empty search and simulated failed database writes. I wanted to see the same record before and after each simulated failure and make sure the error message kept internal details private. All 10 checks passed on MongoDB using generated records. I&#x27;d like to repeat the index comparison with the original course dataset to see how its mix of breeds affects the result.</p>
+</div></details>
+    </article>
+  </section>
+  <section id="outcomes">
+    <h2>Computer Science Course Outcomes</h2>
+    <ol><li><strong>Collaboration and decision-making.</strong> The self-assessment describes how I share information across roles. The code review explains the changes a teammate or manager could evaluate. In Travlr, I turned Prof. Sanford’s feedback into tests for specific failure cases.</li>
+<li><strong>Written, oral, and visual communication.</strong> The narratives explain what changed and why. The captioned walkthrough pairs the original source with review notes.</li>
+<li><strong>Design, algorithms, and trade-offs.</strong> The Gaming Room compares a working linear search with HashMap lookups. Grazioso Salvare uses MongoDB execution statistics to evaluate an index.</li>
+<li><strong>Technical tools and practical solutions.</strong> Travlr uses an Express service and automated route tests. The Gaming Room tests consistent game lookups. Grazioso Salvare uses MongoDB pagination, aggregation, and indexing.</li>
+<li><strong>Security and protection of data.</strong> Travlr validates writes and keeps internal errors private. Grazioso Salvare keeps connection settings outside source code, validates search inputs, and blocks ambiguous record edits and deletes.</li>
+</ol>
+  </section>
 </main>
-
-<footer>
-    <p>© 2026 Armani | Computer Science ePortfolio</p>
-    <p>Southern New Hampshire University</p>
-</footer>
-
+<footer><p>Armani Pompey | CS 499 Computer Science Capstone</p><p><a href="https://github.com/savante-p/savante-p.github.io">View the GitHub repository</a></p></footer>
 </body>
 </html>
